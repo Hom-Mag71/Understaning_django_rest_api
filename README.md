@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ﻿# UnderstandingAPI
 
 A Django REST Framework project for learning and demonstrating API development. This repository is part of my record of work and learning during a one-month volunteer period.
