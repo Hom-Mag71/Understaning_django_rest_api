@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# UnderstandingAPI
 
 A Django REST Framework project for learning and demonstrating API development. This repository is part of my record of work and learning during a one-month volunteer period.
@@ -52,3 +53,7 @@ docker compose down
 - Learned about `SnippetSerializer`, the `ListCreateAPIView` and `RetrieveUpdateDestroyAPIView` views, and the `as_view()` function.
 - Partly understood authentication with `IsAuthenticatedOrReadOnly` and implemented the code.
 - Partly understood Docker Compose and ran and tested the API with Postman.
+=======
+# Understaning_django_rest_api
+Mostly for understanding what is API. I mostly understand by doing it partial on code and seeing out on error or the output it suppose to happen 
+>>>>>>> c3420c8cdbe3407970ab262712a1953db527834e
