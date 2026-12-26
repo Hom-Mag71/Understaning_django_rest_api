@@ -9,29 +9,46 @@ A Django REST Framework project for learning and demonstrating API development. 
 - Serializers, permissions, and pagination
 - Docker-based local development
 
-## Run locally
+## Run locally with Python
 
-1. Create and activate a Python virtual environment.
-2. Install dependencies:
+From the project folder, create and activate a virtual environment in PowerShell:
 
-   ```powershell
-   pip install -r requirements.txt
-   ```
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
 
-3. Run database migrations:
+Install dependencies, create the database tables, and start the server:
 
-   ```powershell
-   python manage.py migrate
-   ```
+```powershell
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
+```
 
-4. Start the development server:
+The API root is at `http://127.0.0.1:8000/`. It links to the snippets and users endpoints.
 
-   ```powershell
-   python manage.py runserver
-   ```
+## Run with Docker
 
-The API will be available at `http://127.0.0.1:8000/`.
+With Docker Desktop running, start the service and apply migrations:
+
+```powershell
+docker compose up --build -d
+docker compose exec web python manage.py migrate
+```
+
+The API root is available at `http://127.0.0.1:8000/`. Stop the service with:
+
+```powershell
+docker compose down
+```
 
 ## Volunteer learning notes
 
-Add dated notes about tasks completed, concepts practiced, challenges, and lessons learned during the volunteer period. Only include material you are allowed to share publicly.
+### Friday, December 25, 2026
+
+- Completed a basic introduction to REST APIs and serializers.
+- Worked through the [Django REST Framework beginner tutorial](https://www.learndjango.com/tutorials/official-django-rest-framework-tutorial-beginners).
+- Learned about `SnippetSerializer`, the `ListCreateAPIView` and `RetrieveUpdateDestroyAPIView` views, and the `as_view()` function.
+- Partly understood authentication with `IsAuthenticatedOrReadOnly` and implemented the code.
+- Partly understood Docker Compose and ran and tested the API with Postman.
