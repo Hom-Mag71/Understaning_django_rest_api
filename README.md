@@ -7,6 +7,7 @@ This repository documents my backend development learning journey through practi
 ## Projects
 
 ### 1. UnderstandingAPI
+
 A Django REST Framework learning project covering:
 - Serializers and ModelSerializers
 - Generic views and API endpoints
@@ -17,6 +18,7 @@ A Django REST Framework learning project covering:
 [View Project](UnderstandingAPI/README.md)
 
 ### 2. AuthenticationAPI
+
 A Django REST Framework practice project focused on authentication:
 - User account and profile endpoints
 - Login and logout functionality
@@ -25,12 +27,72 @@ A Django REST Framework practice project focused on authentication:
 - API testing with Postman
 
 ### 3. drf_todo
+
 A beginner-friendly Django REST Framework Todo API project covering:
 - Django models
 - Serializers
 - API views
 - CRUD operations
 - URL routing
+
+### 4. DRF_Authentication
+
+A Django REST Framework Notes API project focused on authentication, authorization, and secure API development.
+
+**Knox Authentication**
+- Knox installation and configuration
+- Token-based authentication
+- Login and logout endpoints
+- Token generation and revocation
+- Logout from all sessions
+- Testing authentication with Postman
+
+**Generic Views and CRUD**
+- ListCreateAPIView
+- RetrieveUpdateDestroyAPIView
+- Implementing CRUD operations
+- Understanding perform_create()
+
+**Permissions and Security**
+- IsAuthenticated
+- IsAuthenticatedOrReadOnly
+- Custom IsOwnerOrReadOnly permission
+- has_permission()
+- has_object_permission()
+- SAFE_METHODS
+- User ownership using ForeignKey
+- User-specific queryset filtering
+- Protecting notes from unauthorized access
+
+**Filtering and Searching**
+- SearchFilter
+- OrderingFilter
+- DjangoFilterBackend
+- Searching by title and description
+- Ordering by title and created_at
+- Exact field filtering
+- Combining search and ordering
+
+**Pagination**
+- PageNumberPagination
+- LimitOffsetPagination
+- CursorPagination
+- Creating a custom CursorPagination class
+- Configuring default pagination settings
+- Understanding page size, limit, and offset
+- Cursor-based navigation
+- Testing pagination using Postman
+
+**API Testing**
+- Testing endpoints using Postman
+- Testing multiple user accounts
+- Testing authentication and permissions
+- Testing filtering, searching, ordering, and pagination
+- Debugging API errors
+
+**Status:** In Progress
+
+[View Project](DRF_Authentication/README.md)
 
 ## Repository Structure
 
@@ -40,6 +102,7 @@ Intern_work/
 ├── AuthenticationAPI/
 ├── drf_todo/
 ├── UnderstandingAPI/
+├── DRF_Authentication/
 ├── InternWork_Documentation.docx
 └── README.md
 ```
@@ -75,13 +138,26 @@ Refer to each project's README for its specific setup instructions.
 - Python
 - Django
 - Django REST Framework
+- Django REST Knox
+- django-filter
 - PostgreSQL / SQLite
 - Postman
 - Git & GitHub
 - Docker
+
+## Upcoming Learning Topics
+
+- DRF Throttling
+- Advanced API security
+- Budget Management System (Main Portfolio Project)
+- Free deployment
 
 ## Learning Approach
 
 I learn primarily through practical implementation: writing code, testing API requests, observing outputs and errors, debugging problems, and understanding why things work.
 
 This repository will continue to grow as I explore more backend development concepts and build additional projects.
+
+## Goal
+
+Build strong backend development fundamentals and become job-ready for an entry-level Python/Django Backend Developer position.
