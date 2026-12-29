@@ -64,6 +64,18 @@ A Django REST Framework Notes API project focused on authentication, authorizati
 - User-specific queryset filtering
 - Protecting notes from unauthorized access
 
+**Role-Based Access Control (RBAC)**
+- UserProfile model
+- OneToOneField relationship
+- Automatic profile creation using Django signals
+- post_save signal
+- AppConfig.ready() for signal registration
+- Default viewer role assignment
+- Custom role-based permissions
+- Admin, Editor, and Viewer roles
+- Changing user roles through Django shell
+- Testing role-based permissions with Postman
+
 **Filtering and Searching**
 - SearchFilter
 - OrderingFilter
@@ -101,9 +113,10 @@ A Django REST Framework Notes API project focused on authentication, authorizati
 - Testing authentication and permissions
 - Testing filtering, searching, ordering, and pagination
 - Testing throttling and rate limits
+- Testing role-based access control
 - Debugging API errors
 
-**Status:** In Progress
+**Status:** In Progress (Core implementation and testing completed; final cleanup and documentation remaining.)
 
 [View Project](DRF_Authentication/README.md)
 
@@ -160,7 +173,6 @@ Refer to each project's README for its specific setup instructions.
 
 ## Upcoming Learning Topics
 
-- DRF Throttling
 - Advanced API security
 - Budget Management System (Main Portfolio Project)
 - Free deployment

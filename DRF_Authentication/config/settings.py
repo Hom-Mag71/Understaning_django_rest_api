@@ -38,9 +38,9 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
 
+    'notes.apps.NotesConfig',
     'knox',
     'rest_framework',
-    'notes',
     'django_filters',
 ]
 
