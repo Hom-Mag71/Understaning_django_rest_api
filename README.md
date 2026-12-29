@@ -37,7 +37,7 @@ A beginner-friendly Django REST Framework Todo API project covering:
 
 ### 4. DRF_Authentication
 
-A Django REST Framework Notes API project focused on authentication, authorization, and secure API development.
+A Django REST Framework Notes API project focused on authentication, authorization, API security, and request management.
 
 **Knox Authentication**
 - Knox installation and configuration
@@ -83,11 +83,24 @@ A Django REST Framework Notes API project focused on authentication, authorizati
 - Cursor-based navigation
 - Testing pagination using Postman
 
+**Throttling and Rate Limiting**
+- Understanding API throttling
+- AnonRateThrottle
+- UserRateThrottle
+- ScopedRateThrottle
+- Configuring DEFAULT_THROTTLE_CLASSES
+- Configuring DEFAULT_THROTTLE_RATES
+- Setting throttle_scope on API views
+- Applying different rate limits to different endpoints
+- Testing throttling with Postman
+- Understanding HTTP 429 (Too Many Requests)
+
 **API Testing**
 - Testing endpoints using Postman
 - Testing multiple user accounts
 - Testing authentication and permissions
 - Testing filtering, searching, ordering, and pagination
+- Testing throttling and rate limits
 - Debugging API errors
 
 **Status:** In Progress
