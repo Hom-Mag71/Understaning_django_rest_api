@@ -7,3 +7,4 @@ class CustomLoginView(LoginView):
 
     authentication_classes = [BasicAuthentication]
     permission_classes = [AllowAny]
+    throttle_scope = 'login'

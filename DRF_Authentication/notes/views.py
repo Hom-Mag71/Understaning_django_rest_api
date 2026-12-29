@@ -1,4 +1,6 @@
 from django.shortcuts import render
+
+import notes
 from .models import Note
 from rest_framework import generics, permissions
 from .serializers import NoteSerializer
@@ -15,6 +17,7 @@ class NoteCursorPagination(CursorPagination):
 class NoteListCreateView(generics.ListCreateAPIView):
     serializer_class = NoteSerializer
     permission_classes = [permissions.IsAuthenticated]
+    throttle_scope = 'notes'
 
     pagination_class = NoteCursorPagination
 
