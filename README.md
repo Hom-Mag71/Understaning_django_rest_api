@@ -116,6 +116,37 @@ A Django REST Framework Notes API project focused on authentication, authorizati
 - Testing role-based access control
 - Debugging API errors
 
+### 5. Advanced_DRf
+
+A hands-on Django REST Framework project focused on advanced serializers, relationships, background tasks, and API development.
+
+**Advanced Serializers — Completed**
+- Nested Serializers
+- Writable Nested Serializers
+- Custom create() and update() methods
+- PUT and PATCH operations
+- Field-level and object-level validation
+- Writable ManyToMany relationships
+- Read-only and Write-only fields
+- SerializerMethodField
+- Custom serializer fields and methods
+
+**Background Task Processing**
+- Understanding Celery
+- Configuring Celery with Django
+- Setting up Redis as a message broker
+- Running Redis using Docker
+- Creating background tasks with shared_task
+- Executing asynchronous tasks using delay()
+- Running and testing the Celery worker on Windows
+
+**Next Topics**
+- Generic Views and Mixins
+- ViewSets
+- Routers
+- API testing with Postman
+
+
 **Status:** In Progress (Core implementation and testing completed; final cleanup and documentation remaining.)
 
 [View Project](DRF_Authentication/README.md)
